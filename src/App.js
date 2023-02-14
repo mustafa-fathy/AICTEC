@@ -1,8 +1,15 @@
 import React from 'react'
+import { Container } from 'react-bootstrap'
+import Footer from './Components/Footer'
 
 const App = () => {
   return (
-    <div>App</div>
+    <>
+    <Container>
+    Routes
+    </Container>
+    <Footer/>
+    </>
   )
 }
 
