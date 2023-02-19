@@ -6,11 +6,11 @@ import Home from './Components/Home';
 const App = () => {
   return (
     <>
-    <Container>
-    Routes
+    
+    
     <HeaderNavbar />
       <Home />
-    </Container>
+    
     <Footer/>
     </>
   )
