@@ -3,15 +3,18 @@
   --main-color: #30A84B;
   --main-transition: 0.3s;
 }
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
+
 body {
-  font-family: 'Lato' , 'sans-serif' !important;
+  font-family: 'Lato', 'sans-serif' !important;
 }
+
 /* style section heading */
 .main-heading-p {
   color: var(--main-color);
@@ -20,78 +23,96 @@ body {
   font-size: 14px;
   margin-bottom: 4px;
 }
+
 .main-heading-h {
   font-size: 2rem;
   font-weight: 800;
   text-transform: capitalize;
 }
+
 .section-heading {
   padding: 2rem 0;
 }
+
 /* ------------------
 style the Navbar
 ---------------------- */
 #one {
   color: red;
 }
+
 .logo-img {
   max-width: 100%;
   height: auto;
   width: 120px;
   cursor: pointer;
 }
+
 .navbar {
   background-color: #333;
 }
+
 .navbar-links {
   justify-content: end;
 }
+
 .nav-link {
   color: #eee !important;
   padding: 1rem !important;
   font-size: 14px;
   font-weight: 100;
 }
+
 .nav-link.active {
   color: var(--main-color) !important;
 }
-#nav-links  {
+
+#nav-links {
   color: #eeee;
 }
+
 #link1 {
   color: #eee;
   padding-right: 1rem !important;
 }
+
 #navbarScrollingDropdown {
   color: #eee;
 }
+
 .contact-btn {
-  color: #fff!important;
+  color: #fff !important;
   font-family: boldnumber;
   background: #30A84B;
   border: 1px solid #30A84B;
   padding: 10px;
   border-radius: 0;
 }
+
 .consultation {
   background-color: inherit !important;
   padding: 10px;
   border-radius: 0;
   border-color: var(--main-color) !important;
 }
+
 .consultation:hover {
   background-color: inherit;
   border-color: white;
 }
+
 .contact-btn {
   background-color: #30A84B !important;
 }
+
 #link1:hover {
   color: var(--main-color) !important;
 }
+
 .nav-link:hover {
   color: var(--main-color) !important;
 }
+
 .dropdown-item {
   background-color: transparent !important;
   font-size: 15px;
@@ -100,24 +121,29 @@ style the Navbar
   line-height: 30px;
   transition: var(--main-transition);
 }
+
 .dropdown-item:hover {
   margin-left: 10px;
 }
+
 .dropdown-item svg {
   color: var(--main-color);
   font-size: 10px;
   margin-right: 10px;
   /* display: none; */
-} 
+}
+
 .dropdown-item:hover .dropdown-item svg {
   display: block;
 }
+
 .navbar-nav .dropdown-menu {
   min-width: 320px;
   margin-top: 20px !important;
   border-top: 2px solid var(--main-color);
   transition: var(--main-transition) !important;
 }
+
 /* ------------------
 start the Home page
 ---------------------- */
@@ -125,16 +151,20 @@ start the Home page
   left: 50px !important;
   justify-content: start !important;
 }
+
 .carousel-control-next {
   right: 50px !important;
   justify-content: end !important;
 }
+
 .carousel-item {
   max-height: calc(100vh - 300px) !important;
 }
+
 .carousel-caption {
   top: 10% !important;
 }
+
 .slider-even h2 {
   top: 10% !important;
   font-size: 60px;
@@ -142,20 +172,24 @@ start the Home page
   text-align: start !important;
   line-height: 1;
 }
+
 .slider-odd h2 {
   top: 20% !important;
   font-size: 60px;
   font-weight: 800;
 }
-.carousel-item-heading > p{
+
+.carousel-item-heading>p {
   color: #aeaacb;
-  line-height: 48px ;
+  line-height: 48px;
   text-align: start;
   font-size: 60px;
 }
+
 .carousel-item-paragraph {
   font-size: 25px;
 }
+
 .order-btn {
   padding: 12px 30px;
   border: 1px solid #FFFFFF;
@@ -164,9 +198,41 @@ start the Home page
   color: #fff;
   background-color: transparent;
 }
+
 .order-btn:hover {
   background-color: var(--main-color);
   transition: var(--main-transition);
+}
+
+.foot {
+  position: absolute;
+  width: 1920px;
+  height: 542px;
+  left: 0px;
+  top: 41px;
+  background: linear-gradient(142.77deg, #010101 42.91%, #30A84B 118.6%);
+  width: 100%;
+  padding: 90px;
+  margin-top: 1000px;
+}
+.Subscribe-footer-btn{
+  color: #FFFFFF;
+  background-color: #30a84b;
+  border:#30A84B solid 1px;
+  border-radius: 5px;
+  font-weight: 400;
+  
+ 
+}
+.input-footer{
+  border-radius: 5px;
+  font-weight: 400;
+  background-color: #333;
+  border-color: #333;
+}
+.input-footer::after{
+  color:#333;
+  border-color: #333;
 }
 /* ------------------
 start the About page

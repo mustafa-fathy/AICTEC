@@ -1,18 +1,24 @@
 import React from 'react'
-import { Container } from 'react-bootstrap'
 import Footer from './Components/Footer'
 import HeaderNavbar from './Components/Navbar';
 import Home from './Components/Home';
+
 const App = () => {
   return (
-    <>
+ <div>
+     <HeaderNavbar />
+
     
+ 
+      <Home/>
     
-    <HeaderNavbar />
-      <Home />
-    
+   
+   
     <Footer/>
-    </>
+      
+    
+    
+    </div>
   )
 }
 export default App
