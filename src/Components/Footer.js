@@ -10,7 +10,6 @@ const Footer = () => {
                 <h5 className='text-white'>Get In Touch</h5>
                 <Form className=''>
       <Form.Group className="mb-3 d-flex" controlId="formBasicEmail">
-   
         <Form.Control type="email" placeholder="Enter email" />
         <Button variant="btn btn-success" type="submit">
         Submit
