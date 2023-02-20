@@ -119,7 +119,7 @@ style the Navbar
   transition: var(--main-transition) !important;
 }
 /* ------------------
-style the home section 
+start the Home page
 ---------------------- */
 .carousel-control-prev {
   left: 50px !important;
@@ -169,5 +169,5 @@ style the home section
   transition: var(--main-transition);
 }
 /* ------------------
-style the About section
+start the About page
 ---------------------- */
