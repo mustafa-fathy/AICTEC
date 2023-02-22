@@ -1,6 +1,7 @@
 /* the global rules */
 :root {
   --main-color: #30A84B;
+  --second-color: #333;
   --main-transition: 0.3s;
 }
 * {
@@ -322,7 +323,6 @@ Style Services Section
 }
 .service-contenet h5 {
   font-size: 20px;
-  font-family: 'Lato';
   font-weight: 600;
   margin-bottom: 2rem;
 }
@@ -332,3 +332,132 @@ Style Services Section
   font-weight: 300;
   font-family: 'Lato';
 }
+/* ------------------
+Style News Section
+---------------------- */
+.card-title  {
+  font-size: 20px !important;
+  font-weight: 800 !important;
+  text-transform: capitalize;
+  margin-bottom: 20px !important;
+  color: var(--main-color);
+  cursor: pointer;
+}
+.card-text {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e4e4e7;
+  line-height: 1.875;
+  font-size: 22px;
+  opacity: 0.7;
+}
+.news-list {
+  border-bottom: 1px solid #e4e4e7;
+  opacity: 0.7;
+}
+.news-items > svg{
+  font-size: 20px;
+}
+.card-news-link:hover {
+  cursor: pointer;
+}
+.card-news-link > svg {
+  font-size: 20px;
+}
+.card-news-link > span {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.news-btn {
+  width: fit-content !important;
+  background-color: var(--main-color);
+  margin:20px 20px 0 auto !important;
+  color: #eee;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  border-color: #eee;
+}
+.news-btn:hover {
+  background-color: var(--second-color);
+}
+/* ------------------
+Style Contact Section
+---------------------- */
+#Contact {
+  background: linear-gradient(180deg,rgba(230,255,235,0) 0%,rgba(230,255,235,.45) 31.77%,rgba(230,255,235,.45) 64.06%,rgba(230,255,235,0) 100%);;
+}
+.contact-icons {
+  font-size: 45px;
+  color: var(--main-color);
+}
+.mailbox{
+  background-color: var(--second-color);
+  padding: 30px 30px 12px 30px;;
+  border-radius: 20px;
+}
+.contact-mails > h5 {
+  color: #ffff;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+.contact-mails > p:first-of-type {
+  font-weight: 300;
+  line-height: 1.875;
+  font-size: 22px;
+  color: darkgray;
+}
+.aictec-mail {
+  color: #30a84b;
+  font-weight: 400;
+  font-size: 24px!important;
+  line-height: 58px!important;
+}
+.aictec-mail:hover {
+  cursor: pointer;
+}
+.contact-icons.phone {
+  transform: rotate(-40deg);
+}
+.contact-form {
+  padding: 30px;
+  background-color: #ffff;
+  border: 1px solid #F1F1F1;
+  box-shadow: 0 4px 75px #00000012;
+  border-radius: 20px;
+} 
+.contact-form label {
+  color: var(--main-color);
+  font-size: 15px;
+  font-weight: 600;
+}
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgb(158 253 13 / 20%) !important;
+  border-color: var(--second-color) !important;
+}
+.form-control {
+  line-height: 2.5 !important;
+}
+.contact-btn {
+  color: #fff;
+  background-color: var(--second-color) !important;
+  text-transform: uppercase;
+  font-weight: 600;
+
+}
+/* ------------------
+Style Partners Section
+---------------------- */
+.partners img {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+}
+.partners div {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+
+

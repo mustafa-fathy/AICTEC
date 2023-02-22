@@ -1,8 +1,19 @@
-import {Row, Col, Carousel} from 'react-bootstrap';
+import {Row, Col, Carousel, Card, Form} from 'react-bootstrap';
+import partner1 from '../Images/partner1.png';
+import partner2 from '../Images/partner2.png';
+import partner3 from '../Images/partner3.png';
+import partner4 from '../Images/partner4.png';
+import partner5 from '../Images/partner5.png';
+import partner6 from '../Images/partner6.png';
+import partner7 from '../Images/partner7.png';
+import partner8 from '../Images/partner8.png';
+import partner9 from '../Images/partner9.png';
+import partner10 from '../Images/partner10.png';
 import slider1 from '../Images/slider1.png';
 import slider2 from '../Images/slider2.jpg';
 import sliderImg from '../Images/sliderImg.png';
 import Firstgrade from '../Images/certificate1.png'
+import { FaMailBulk } from "react-icons/fa";
 import videoimg from '../Images/videoImg.png';
 import SolutionsPic from '../Images/ch1.png';
 import  Vision  from '../Images/ch2.png';
@@ -15,8 +26,8 @@ import service3 from '../Images/serv3.png';
 import service4 from '../Images/serv4.png';
 import service5 from '../Images/serv5.png';
 import service6 from '../Images/serv6.png';
-// import customerIcon from '../Images/icon customers.png';
-import { FaPlay } from "react-icons/fa";
+import newsPic from '../Images/news-pic1.png';
+import { FaPlay, FaRegCalendarCheck, FaChevronCircleLeft, FaPhoneVolume } from "react-icons/fa";
 function Home() {
     return (
         <div>
@@ -217,7 +228,7 @@ function Home() {
                 </div>
             </section>
             {/* build the service section  */}
-            <section>
+            <section id='Services'>
                 <div className='container'>
                     <div className="section-heading my-5">
                         <p className="main-heading-p">  OUR SERVICES </p>
@@ -264,7 +275,7 @@ function Home() {
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service5} alt='service-img' className='img-fluid'/>
                                 <div className='service-contenet'>
-                                    <h5>CCTV SOLUTION</h5>
+                                    <h5>CLOSED CIRCUIT TV (CCTV) SOLUTION</h5>
                                     <p>video surveillance system is a critical component of a comprehensive security strategy. Whether you manage one location or thousands, an effective vid ...  </p>
                                 </div>
                             </div>
@@ -281,6 +292,156 @@ function Home() {
                     </Row>
                 </div>
             </section>
+            {/* build news section  */}
+            <section id='News'>
+                <div className="container">
+                    <div className="section-heading my-5">
+                        <p className="main-heading-p">  OUR RECENT NEWS </p>
+                        <h2 className="main-heading-h">Read Our Latest News</h2>
+                    </div>
+                    <Row>
+                        <Col lg={4} md={4} sm={12} >
+                            <Card>
+                                <Card.Img variant="top" src={newsPic} />
+                                <Card.Body className='pb-0'>
+                                    <Card.Title>The launch of the new identity</Card.Title>
+                                    <Card.Text>
+                                        Advance International for Communications and Information Technology launched its new identity, 
+                                        which expresses its keeping pace with developments in the manufacture and supply of protection systems and its future, and its pivotal role in ...
+                                    </Card.Text>
+                                    <ul className='d-flex px-0 pb-3 news-list'>
+                                        <li className='news-items'>
+                                            <FaRegCalendarCheck />
+                                            <span className='ps-3'> Jan 1, 2021 </span>
+                                        </li>
+                                    </ul>
+                                    <p className='text-uppercase card-news-link'>
+                                        <FaChevronCircleLeft  />
+                                        <span className='ps-3'>load more</span>
+                                    </p>
+                                </Card.Body>
+                            </Card>
+                        </Col>
+                        <Col md={4} sm={12} >
+                            <Card>
+                                <Card.Img variant="top" src={newsPic} />
+                                <Card.Body className='pb-0'>
+                                    <Card.Title>The general assembly of AICTEC </Card.Title>
+                                    <Card.Text>
+                                        International Company For Communications and Information Technology announced on Tuesday 14 Jumada Al-Awwal, corresponding to December 29,
+                                        the decision of its Board of Directors to convert the company into a closed joint stock...
+                                    </Card.Text>
+                                    <ul className='d-flex px-0 pb-3 news-list'>
+                                        <li className='news-items'>
+                                            <FaRegCalendarCheck />
+                                            <span className='ps-3'> Jan 5, 2021  </span>
+                                        </li>
+                                    </ul>
+                                    <p className='text-uppercase card-news-link'>
+                                        <FaChevronCircleLeft  />
+                                        <span className='ps-3'>load more</span>
+                                    </p>
+                                </Card.Body>
+                            </Card>
+                        </Col>
+                        <Col md={4} sm={12} >
+                            <Card>
+                                <Card.Img variant="top" src={newsPic} />
+                                <Card.Body className='pb-0'>
+                                    <Card.Title>2021 Annual Meeting</Card.Title>
+                                    <Card.Text>
+                                        Advance International Company announces the results of the annual assembly meeting that was held exactly on the morning of Thursday 19 Shaban 1442
+                                        AH corresponding to April 01 2021 AD at the company's headquarter ... 
+                                    </Card.Text>
+                                    <ul className='d-flex px-0 pb-3 news-list'>
+                                        <li className='news-items'>
+                                            <FaRegCalendarCheck />
+                                            <span className='ps-3'>  Apr 1, 2021  </span>
+                                        </li>
+                                    </ul>
+                                    <p className='text-uppercase card-news-link'>
+                                        <FaChevronCircleLeft  />
+                                        <span className='ps-3'>load more</span>
+                                    </p>
+                                </Card.Body>
+                            </Card>
+                        </Col>
+                        <button className=' news-btn text-uppercase'>all news</button>
+                    </Row>
+                </div>
+            </section>
+            {/* build contact section  */}
+            <section id='Contact'>
+                <div className='container'>
+                    <div className="section-heading my-5">
+                        <p className="main-heading-p">  contact details </p>
+                        <h2 className="main-heading-h"> Send your inquiry and we will contact you as soon as possible </h2>
+                    </div>
+                    <Row className='justify-content-around'>
+                        <Col lg={5} md={5} sm={6}>
+                            <div className='d-flex mailbox mb-5'>
+                                <FaMailBulk className='contact-icons'/>
+                                <div className='contact-mails ps-4'>
+                                    <h5>Our Mailbox :</h5>
+                                    <p>Our customer care is open from Sunday to Thursday 10:00 am to 6:00 pm. </p>
+                                    <p className='aictec-mail mb-0'>info@aictec.com</p>
+                                </div>
+                            </div>
+                            <div className='d-flex mailbox'>
+                                <FaPhoneVolume className='contact-icons phone'/>
+                                <div className='contact-mails ps-4'>
+                                    <h5>Our Phone :</h5>
+                                    <p> Our support team will get back to in 48-h during standard business hours.  </p>
+                                    <p className='aictec-mail mb-0'>966-920021721</p>
+                                </div>
+                            </div>
+                        </Col>
+                        <Col lg={6} md={6} sm={6}>
+                        <Form className='contact-form'>
+                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                                <Form.Label>Your Name *</Form.Label>
+                                <Form.Control type="text" required/>
+                            </Form.Group>
+                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                                <Form.Label>Your Email *</Form.Label>
+                                <Form.Control type="email" required/>
+                            </Form.Group>
+                            <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                                <Form.Label>Message...</Form.Label>
+                                <Form.Control as="textarea" rows={4} />
+                            </Form.Group>
+                            <button class=" news-btn text-uppercase" type='submit'>send message</button>
+                        </Form>
+                        </Col>
+                    </Row>
+                </div>
+            </section>
+            {/* build Partner section  */}
+            <section id='Partner'>
+                <div className='container'>
+                    <div className="section-heading my-5">
+                        <p className="main-heading-p">some of our partner </p>
+                        <h2 className="main-heading-h">Here is some of our popular partner</h2>
+                    </div>
+                    <Row className='justify-content-between mb-5 partners align-items-center text-center'>
+                        <Col lg={2} md={2} sm={4}><img src={partner1} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner2} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner3} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner4} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner5} alt="partner" /></Col>
+                    </Row>
+                    <Row className='justify-content-between partners align-items-center text-center'>
+                        <Col lg={2} md={2} sm={4}><img src={partner6} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner7} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner8} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner9} alt="partner" /></Col>
+                        <Col lg={2} md={2} sm={4}><img src={partner10} alt="partner" /></Col>
+                    </Row>
+                </div>
+            </section>
+
+
+
         </div>
     );
 };
