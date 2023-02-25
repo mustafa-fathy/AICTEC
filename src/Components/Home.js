@@ -1,4 +1,7 @@
+import { FaPlay, FaRegCalendarCheck, FaChevronCircleLeft, FaPhoneVolume,FaMailBulk } from "react-icons/fa";
 import {Row, Col, Carousel, Card, Form} from 'react-bootstrap';
+import SectionHeading from './SectionHeading';
+// import Footer from './Footer';
 import partner1 from '../Images/partner1.png';
 import partner2 from '../Images/partner2.png';
 import partner3 from '../Images/partner3.png';
@@ -13,7 +16,6 @@ import slider1 from '../Images/slider1.png';
 import slider2 from '../Images/slider2.jpg';
 import sliderImg from '../Images/sliderImg.png';
 import Firstgrade from '../Images/certificate1.png'
-import { FaMailBulk } from "react-icons/fa";
 import videoimg from '../Images/videoImg.png';
 import SolutionsPic from '../Images/ch1.png';
 import  Vision  from '../Images/ch2.png';
@@ -27,8 +29,14 @@ import service4 from '../Images/serv4.png';
 import service5 from '../Images/serv5.png';
 import service6 from '../Images/serv6.png';
 import newsPic from '../Images/news-pic1.png';
-import { FaPlay, FaRegCalendarCheck, FaChevronCircleLeft, FaPhoneVolume } from "react-icons/fa";
 function Home() {
+    let SectionHeadingInfo = [
+        {title:"about", sectionDescription:"Your Partner for Tech Innovation"},
+        {title:"OUR SERVICES", sectionDescription:`We Offer a Wide Variety of Technologys and Services`},
+        {title:"OUR RECENT NEWS", sectionDescription:"Read Our Latest News"},
+        {title:"contact details", sectionDescription:"Send your inquiry and we will contact you as soon as possible "},
+        {title:"some of our partner ", sectionDescription:"Here is some of our popular partner"},
+    ]
     return (
         <div>
         {/* build the home  */}
@@ -111,10 +119,7 @@ function Home() {
             {/* build the about section  */}
             <section id='About'>
                 <div className="container">
-                    <div className="section-heading my-5">
-                        <p className="main-heading-p">about aictec</p>
-                        <h2 className="main-heading-h">Your Partner for Tech Innovation</h2>
-                    </div>
+                    <SectionHeading title={SectionHeadingInfo[0].title} sectionDescription={SectionHeadingInfo[0].sectionDescription}/>
                     {/* about info  */}
                     <div className='about-info'>
                         <Row>
@@ -230,10 +235,8 @@ function Home() {
             {/* build the service section  */}
             <section id='Services'>
                 <div className='container'>
-                    <div className="section-heading my-5">
-                        <p className="main-heading-p">  OUR SERVICES </p>
-                        <h2 className="main-heading-h">We Offer a Wide<br></br> Variety of Technologys and Services </h2>
-                    </div>
+                    <SectionHeading title={SectionHeadingInfo[1].title} sectionDescription={SectionHeadingInfo[1].sectionDescription}/>
+
                     <Row className='g-5'>
                         <Col lg={4} md={4} sm={6}>
                             <div className='d-flex align-items-start services-item p-3'>
@@ -295,10 +298,7 @@ function Home() {
             {/* build news section  */}
             <section id='News'>
                 <div className="container">
-                    <div className="section-heading my-5">
-                        <p className="main-heading-p">  OUR RECENT NEWS </p>
-                        <h2 className="main-heading-h">Read Our Latest News</h2>
-                    </div>
+                    <SectionHeading title={SectionHeadingInfo[2].title} sectionDescription={SectionHeadingInfo[2].sectionDescription}/>
                     <Row>
                         <Col lg={4} md={4} sm={12} >
                             <Card>
@@ -373,10 +373,8 @@ function Home() {
             {/* build contact section  */}
             <section id='Contact'>
                 <div className='container'>
-                    <div className="section-heading my-5">
-                        <p className="main-heading-p">  contact details </p>
-                        <h2 className="main-heading-h"> Send your inquiry and we will contact you as soon as possible </h2>
-                    </div>
+                    <SectionHeading title={SectionHeadingInfo[3].title} sectionDescription={SectionHeadingInfo[3].sectionDescription}/>
+
                     <Row className='justify-content-around'>
                         <Col lg={5} md={5} sm={6}>
                             <div className='d-flex mailbox mb-5'>
@@ -417,12 +415,9 @@ function Home() {
                 </div>
             </section>
             {/* build Partner section  */}
-            <section id='Partner'>
+            <section id='Partner' className="mb-5">
                 <div className='container'>
-                    <div className="section-heading my-5">
-                        <p className="main-heading-p">some of our partner </p>
-                        <h2 className="main-heading-h">Here is some of our popular partner</h2>
-                    </div>
+                    <SectionHeading title={SectionHeadingInfo[4].title} sectionDescription={SectionHeadingInfo[4].sectionDescription}/>
                     <Row className='justify-content-between mb-5 partners align-items-center text-center'>
                         <Col lg={2} md={2} sm={4}><img src={partner1} alt="partner" /></Col>
                         <Col lg={2} md={2} sm={4}><img src={partner2} alt="partner" /></Col>
@@ -439,9 +434,6 @@ function Home() {
                     </Row>
                 </div>
             </section>
-
-
-
         </div>
     );
 };

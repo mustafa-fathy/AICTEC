@@ -458,6 +458,57 @@ Style Partners Section
   padding-bottom: 10px;
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
+/* ------------------
+Style Footer Section
+---------------------- */
+#footer {
+  background-image: url(./Images//slider1.png);
+  margin-top: 5rem;
+}
+.footer-btn  {
+  background-color: var(--main-color) !important;
+  color: #eee !important;
+  text-transform: uppercase;
+  font-weight: bold !important;
+}
+.footer-head h5 {
+  color: #eee;
+  font-weight: 800;
+}
+.footer-head h5::after {
+  content: "";
+  background-color: var(--main-color);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 2px;
+}
+.footer-links li {
+  padding-bottom: 15px;
+}
+.footer-links li a{
+  text-decoration: none;
+  color: #eeeeee8f;
+  padding-bottom: 15px;
+  font-size: 18px;
+}
+.footer-links li a:hover {
+  color: var(--main-color);
+}
+.footer-links li a svg {
+  padding-right: 9px;
+  font-size: 32px;
+}
+.copy-right {
+  background-color: rgba(255,255,255,.15);
+  border-radius: 10px;
+  
+}
+.copy-right p {
+  color: #eee;
+  font-size: 22px;
+}
 
 
 

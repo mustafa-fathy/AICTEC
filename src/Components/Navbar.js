@@ -16,7 +16,7 @@ function HeaderNavbar() {
                 <Navbar.Collapse id="navbarScroll " className='navbar-links'>
                     <Nav className="my-2 my-lg-0 align-items-center"  style={{textTransform:"uppercase"}} navbarScroll >
                         <Nav.Link href="#Home" id='link1' className="active">Home</Nav.Link>
-                        <Nav.Link href="#about us" id='link1'>about us</Nav.Link>
+                        <Nav.Link href="#About" id='About'>about us</Nav.Link>
                         <Nav.Link href="#Services" id='link1'>Services</Nav.Link>
                         <NavDropdown title="products" id=" navbarScrollingDropdown">
                             <NavDropdown.Item href="#Smart fingerprint device"><FaCircle /> Smart fingerprint device</NavDropdown.Item>
