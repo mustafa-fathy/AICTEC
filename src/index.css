@@ -215,7 +215,7 @@ Style About Section
 }
 .about-text {
   color: #45454591;
-  font-size: 22px;
+  font-size: 20px;
   margin-bottom: 15px;
   line-height: 1.7;
   font-weight: 400;
@@ -305,6 +305,9 @@ Style About Section
   font-weight: 300;
   font-family: 'Lato';
 }
+.goals-box h3 {
+  font-size: 22px;
+}
 .goals-box h3::before {
   content: "";
   left: 0;
@@ -313,10 +316,28 @@ Style About Section
   width: 4px;
   background-color: var(--main-color);
   margin-bottom: 1rem;
+
 }
 .goals-box {
   border: 2px solid rgba(0,0,0,.187);
   border-radius: 10px;
+  min-height: 350px;
+}
+.director .card-text {
+  border: none;
+  font-size: 14px;
+  font-weight: 800;
+  font-family: 'Lato';
+  color: #000;
+}
+.director .card-text h5 {
+  text-align: center;
+}
+.director .card-text p:first-of-type {
+  margin-bottom: 5px;
+}
+.director .card-body {
+  padding-right: 0;
 }
 /* ------------------
 Style Services Section
