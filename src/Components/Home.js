@@ -1,7 +1,6 @@
 import { FaPlay, FaRegCalendarCheck, FaChevronCircleLeft, FaPhoneVolume,FaMailBulk } from "react-icons/fa";
 import {Row, Col, Carousel, Card, Form} from 'react-bootstrap';
 import SectionHeading from './SectionHeading';
-// import Footer from './Footer';
 import partner1 from '../Images/partner1.png';
 import partner2 from '../Images/partner2.png';
 import partner3 from '../Images/partner3.png';
@@ -28,7 +27,9 @@ import service3 from '../Images/serv3.png';
 import service4 from '../Images/serv4.png';
 import service5 from '../Images/serv5.png';
 import service6 from '../Images/serv6.png';
+import service7 from '../Images/serv7.png';
 import newsPic from '../Images/news-pic1.png';
+// import Footer from "./Footer";
 function Home() {
     let SectionHeadingInfo = [
         {title:"about", sectionDescription:"Your Partner for Tech Innovation"},
@@ -159,8 +160,8 @@ function Home() {
                                     </ul>
                                 </div>
                             </Col>
-                            <Col lg={5} md={5} sm={6}>
-                                <img src={Firstgrade} alt="certification firstgrade"></img> 
+                            <Col lg={4} md={4} sm={6}>
+                                <img src={Firstgrade} alt="certification firstgrade" className="img-fluid"></img> 
                             </Col>
                         </Row>
                     </div>
@@ -211,10 +212,10 @@ function Home() {
                             </div>
                         </div>
                         <Row className='justify-content-between align-items-center mt-5 pt-5'>
-                            <Col lg={4} md={4} sm={12}>
+                            <Col lg={4} md={4} sm={6}>
                                 <img src={projectIcon} alt="certification firstgrade" className='img-fluid'></img> 
                             </Col>
-                            <Col lg={6} md={6} sm={12}>
+                            <Col lg={7} md={7} sm={6}>
                                 <div className='certificate-text-content position-relative p-3'>
                                         <ul className='p-0'>
                                             <li className='certificate-text active one '>
@@ -236,9 +237,8 @@ function Home() {
             <section id='Services'>
                 <div className='container'>
                     <SectionHeading title={SectionHeadingInfo[1].title} sectionDescription={SectionHeadingInfo[1].sectionDescription}/>
-
                     <Row className='g-5'>
-                        <Col lg={4} md={4} sm={6}>
+                        <Col lg={4} md={6} sm={12}>
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service1} alt='service-img' className=''/>
                                 <div className='service-contenet'>
@@ -247,7 +247,7 @@ function Home() {
                                 </div>
                             </div>
                         </Col>
-                        <Col lg={4} md={4} sm={6}>
+                        <Col lg={4} md={6} sm={12}>
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service2} alt='service-img' className='img-fluid'/>
                                 <div className='service-contenet'>
@@ -256,7 +256,7 @@ function Home() {
                                 </div>
                             </div>
                         </Col>
-                        <Col lg={4} md={4} sm={6}>
+                        <Col lg={4} md={6} sm={12}>
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service3} alt='service-img' className='img-fluid'/>
                                 <div className='service-contenet'>
@@ -265,7 +265,7 @@ function Home() {
                                 </div>
                             </div>
                         </Col>
-                        <Col lg={4} md={4} sm={6}>
+                        <Col lg={4} md={6} sm={12}>
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service4} alt='service-img' className='img-fluid'/>
                                 <div className='service-contenet'>
@@ -274,7 +274,7 @@ function Home() {
                                 </div>
                             </div>
                         </Col>
-                        <Col lg={4} md={4} sm={6}>
+                        <Col lg={4} md={6} sm={12}>
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service5} alt='service-img' className='img-fluid'/>
                                 <div className='service-contenet'>
@@ -283,12 +283,21 @@ function Home() {
                                 </div>
                             </div>
                         </Col>
-                        <Col lg={4} md={4} sm={6}>
+                        <Col lg={4} md={6} sm={12}>
                             <div className='d-flex align-items-start services-item p-3'>
                                 <img src={service6} alt='service-img' className='img-fluid'/>
                                 <div className='service-contenet'>
                                     <h5>PARKING MANAGEMENT SOLUTION</h5>
                                     <p>With our complete solution, you can benefit from a reliable, comprehensive, and scalable Vehicle Access Management System for different business areas ... </p>
+                                </div>
+                            </div>
+                        </Col>
+                        <Col lg={4} md={6} sm={12}>
+                            <div className='d-flex align-items-start services-item p-3'>
+                                <img src={service7} alt='service-img' className='img-fluid'/>
+                                <div className='service-contenet'>
+                                    <h5>SOFTWARE PLATFORMS SOLUTIONS</h5>
+                                    <p>At Aictec we providing all security solutions that are compatible with all projects with their various levels of security through specialized software ...  </p>
                                 </div>
                             </div>
                         </Col>
@@ -300,7 +309,7 @@ function Home() {
                 <div className="container">
                     <SectionHeading title={SectionHeadingInfo[2].title} sectionDescription={SectionHeadingInfo[2].sectionDescription}/>
                     <Row>
-                        <Col lg={4} md={4} sm={12} >
+                        <Col lg={4} md={6} sm={12} >
                             <Card>
                                 <Card.Img variant="top" src={newsPic} />
                                 <Card.Body className='pb-0'>
@@ -322,7 +331,7 @@ function Home() {
                                 </Card.Body>
                             </Card>
                         </Col>
-                        <Col md={4} sm={12} >
+                        <Col lg={4} md={6} sm={12} >
                             <Card>
                                 <Card.Img variant="top" src={newsPic} />
                                 <Card.Body className='pb-0'>
@@ -344,7 +353,7 @@ function Home() {
                                 </Card.Body>
                             </Card>
                         </Col>
-                        <Col md={4} sm={12} >
+                        <Col lg={4} md={6} sm={12} >
                             <Card>
                                 <Card.Img variant="top" src={newsPic} />
                                 <Card.Body className='pb-0'>
@@ -374,9 +383,8 @@ function Home() {
             <section id='Contact'>
                 <div className='container'>
                     <SectionHeading title={SectionHeadingInfo[3].title} sectionDescription={SectionHeadingInfo[3].sectionDescription}/>
-
                     <Row className='justify-content-around'>
-                        <Col lg={5} md={5} sm={6}>
+                        <Col lg={5} md={12} sm={12}>
                             <div className='d-flex mailbox mb-5'>
                                 <FaMailBulk className='contact-icons'/>
                                 <div className='contact-mails ps-4'>
@@ -394,7 +402,7 @@ function Home() {
                                 </div>
                             </div>
                         </Col>
-                        <Col lg={6} md={6} sm={6}>
+                        <Col lg={6} md={12} sm={12} className="pt-3">
                         <Form className='contact-form'>
                             <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
                                 <Form.Label>Your Name *</Form.Label>

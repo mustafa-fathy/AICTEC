@@ -2,6 +2,9 @@ import { Nav , NavDropdown, Navbar, Container,Button } from "react-bootstrap";
 import logo from '../Images/logowhite.svg';
 import { FaGlobe } from "react-icons/fa";
 import { FaCircle } from "react-icons/fa";
+import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
+// import {LinkContainer} from 'react-router-bootstrap'
 function HeaderNavbar() {
     return (
         <Navbar expand="lg" className='navbar' sticky="top">
@@ -15,9 +18,10 @@ function HeaderNavbar() {
                 <Navbar.Toggle aria-controls="navbarScroll" />
                 <Navbar.Collapse id="navbarScroll " className='navbar-links'>
                     <Nav className="my-2 my-lg-0 align-items-center"  style={{textTransform:"uppercase"}} navbarScroll >
-                        <Nav.Link href="#Home" id='link1' className="active">Home</Nav.Link>
-                        <Nav.Link href="#About" id='About'>about us</Nav.Link>
-                        <Nav.Link href="#Services" id='link1'>Services</Nav.Link>
+                        {/* <Nav.Link href="#Home" className="active">Home</Nav.Link> */}
+                        <Link to='/home' className="nav-link active">Home</Link>
+                        <Link to='/about' className="nav-link">About</Link>
+                        <Nav.Link href="#Services">Services</Nav.Link>
                         <NavDropdown title="products" id=" navbarScrollingDropdown">
                             <NavDropdown.Item href="#Smart fingerprint device"><FaCircle /> Smart fingerprint device</NavDropdown.Item>
                             <NavDropdown.Item href="#fingerprint"><FaCircle />fingerprint</NavDropdown.Item>
