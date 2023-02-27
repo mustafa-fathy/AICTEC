@@ -4,7 +4,7 @@ import { BsSliders } from "react-icons/bs";
 let Products = ()=> {
     return(
         <>
-        <PageHeader />
+        <PageHeader Head="PRODUCTS"/>
         <div className="container-fluid">
             <Row className="justify-content-evenly">
                 <Col lg={3} md={3} sm={6} className="">

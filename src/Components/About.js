@@ -26,30 +26,30 @@ let About = ()=> {
     ]
     return(
         <div>
-            <PageHeader />
+            <PageHeader Head="ABOUT US"/>
             <div className="container mb-5">
-                {/* about info  */}
-                <div className='about-info'>
+                    {/* about info  */}
+                    <div className='about-info'>
                     <Row className="align-items-center">
-                        <Col lg={6} md={12}>
-                            <div className='about-video-content position-relative'>
-                                <img src={videoimg} className="img-fluid" alt="video-img" />
-                                <div className='position-absolute about-video'>
-                                    <a href='#video' className='position-relative d-block video-link' title='play'>
-                                        <FaPlay className='position-absolute v-icon'/>
-                                    </a>
+                            <Col lg={6} md={12}>
+                                <div className='about-video-content position-relative'>
+                                    <img src={videoimg} className="img-fluid" alt="video-img" />
+                                    <div className='position-absolute about-video'>
+                                        <a href='#video' className='position-relative d-block video-link' title='play'>
+                                            <FaPlay className='position-absolute v-icon'/>
+                                        </a>
+                                    </div>
                                 </div>
-                            </div>
-                        </Col>
-                        <Col lg={6} md={12}>
-                            <p className='about-text'>
-                                Advance International is a company specialized in the field of service systems of all kinds,
-                                through an integrated team with high experience in the field of information technology and communications Advance International has also obtained a number of certificates that prove its excellence in its specialization, which is a first grade classification certificate for the implementation of major government projects in the Kingdom of Saudi Arabia.
-                                It also obtained the international quality certificate ISO 9001:2015
-                            </p>
-                        </Col>
-                    </Row>
-                </div>
+                            </Col>
+                            <Col lg={6} md={12}>
+                                <p className='about-text'>
+                                    Advance International is a company specialized in the field of service systems of all kinds,
+                                    through an integrated team with high experience in the field of information technology and communications Advance International has also obtained a number of certificates that prove its excellence in its specialization, which is a first grade classification certificate for the implementation of major government projects in the Kingdom of Saudi Arabia.
+                                    It also obtained the international quality certificate ISO 9001:2015
+                                </p>
+                            </Col>
+                        </Row>
+                    </div>
                 {/* Principles and Goals  */}
                 <SectionHeading title={SectionHeadingInfo[5].title} sectionDescription={SectionHeadingInfo[5].sectionDescription}/>
                 <Row className="align-items-center g-5">

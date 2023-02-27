@@ -20,7 +20,7 @@ function HeaderNavbar() {
                     <Nav className="my-2 my-lg-0 align-items-center"  style={{textTransform:"uppercase"}} navbarScroll >
                         <Link to='/' className="nav-link active">Home</Link>
                         <Link to='/about' className="nav-link">About</Link>
-                        <Nav.Link href="#Services">Services</Nav.Link>
+                        <Nav.Link href='/services'>Services</Nav.Link>
                         <NavDropdown title="products" id=" navbarScrollingDropdown">
                             <Link  to={"/products"}>
                                 <NavDropdown.Item href="#fingerprint"><FaCircle />products</NavDropdown.Item>
