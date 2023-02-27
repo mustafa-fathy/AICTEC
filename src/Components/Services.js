@@ -10,6 +10,7 @@ const Services = () => {
     <>
       <Navbar />
       <PageHeader Head="Services" />
+      
       <Container className='py-5'>
         <Row>
           <Col lg={6} md={12}>
@@ -38,12 +39,20 @@ const Services = () => {
           </Col>
         </Row>
       </Container>
-
-      <div className='img-service'>
-        <div className='servicess'>
-
-        </div>
-      </div>
+      
+<div className='img-service'>
+  <div className='servicess'>
+<Container className='d-flex justify-content-center py-5'>
+  <Row>
+    <Col md={12} className="text-center">
+<h1 className='bannner-head '>Why are you waiting ?</h1>
+<p className='banner-pargraph'>Get your consultation appointment now and we will answer all your questions</p>
+    </Col>
+  </Row>
+</Container>
+  </div>
+</div>
+     
 
     </>
   )
