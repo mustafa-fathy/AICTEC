@@ -48,6 +48,21 @@ a, ul {
   font-size: 20px;
 }
 /* ------------------
+Style pageHeader Component
+---------------------- */
+.pageheader {
+  background-image: url(./Images/slider1.png);
+  min-height: 30vh;
+  background-size: cover;
+  color: #30a84b;
+}
+.pageheader h2 {
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 45px;
+}
+/* ------------------
 style the Navbar
 ---------------------- */
 #one {
@@ -99,7 +114,7 @@ style the Navbar
   border-color: var(--main-color) !important;
 }
 .consultation:hover {
-  background-color: inherit;
+  background-color: var(--main-color);
   border-color: white;
 }
 .contact-btn {
@@ -608,17 +623,35 @@ Style Footer Section
 /* ------------------
 Style pageHeader Component
 ---------------------- */
-.pageheader {
-  background-image: url(./Images/slider1.png);
-  min-height: 30vh;
-  /* background: #ffffff url("img_tree.png") no-repeat right top; */
-  background-size: cover;
-  background: #262051 center center no-repeat;
-  color: #30a84b;
+.project-category {
+  padding: 20px 10px;
+  border: 2px solid #F0F5F3;
 }
-.pageheader h2 {
-  color: #fff;
-  text-transform: uppercase;
-  font-weight: 800;
-  font-size: 45px;
+.project-category-title {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  background-color: #F0F5F3;
+  color: var(--main-color);
+  font-weight: 900;
+  text-align: start;
+  margin-bottom: 20px;
+}
+.project-category-title span {
+  padding-left: 15px;
+}
+.project-category-title svg {
+  font-size: 20px;
+}
+.project-category-text {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  color: #45454591;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.cat-list {
+  position: sticky;
+  top: 20px;
 }

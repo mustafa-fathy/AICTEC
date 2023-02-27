@@ -18,11 +18,13 @@ function HeaderNavbar() {
                 <Navbar.Toggle aria-controls="navbarScroll" />
                 <Navbar.Collapse id="navbarScroll " className='navbar-links'>
                     <Nav className="my-2 my-lg-0 align-items-center"  style={{textTransform:"uppercase"}} navbarScroll >
-                        {/* <Nav.Link href="#Home" className="active">Home</Nav.Link> */}
                         <Link to='/' className="nav-link active">Home</Link>
                         <Link to='/about' className="nav-link">About</Link>
                         <Nav.Link href="#Services">Services</Nav.Link>
                         <NavDropdown title="products" id=" navbarScrollingDropdown">
+                            <Link  to={"/products"}>
+                                <NavDropdown.Item href="#fingerprint"><FaCircle />products</NavDropdown.Item>
+                            </Link>
                             <NavDropdown.Item href="#Smart fingerprint device"><FaCircle /> Smart fingerprint device</NavDropdown.Item>
                             <NavDropdown.Item href="#fingerprint"><FaCircle />fingerprint</NavDropdown.Item>
                             <NavDropdown.Item href="#iClock360"><FaCircle /> iClock360  </NavDropdown.Item>
@@ -46,7 +48,9 @@ function HeaderNavbar() {
                             <Button variant="" className="text-uppercase contact-btn">contact us</Button>
                         </Nav.Link>
                         <Nav.Link className="book-consultation" href="#Book a consultation">
-                            <Button variant="primary" className="text-uppercase consultation">Book a consultation</Button>
+                            <Link to={'/book'}>
+                                <Button variant="primary" className="text-uppercase consultation">Book a consultation</Button>
+                            </Link>
                         </Nav.Link>
                     </Nav>
                 </Navbar.Collapse>
