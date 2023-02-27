@@ -570,3 +570,21 @@ Style pageHeader Component
   margin-left: 10px;
   margin-right: 10px;
 }
+
+.img-service{
+background-image: url(Images/servvv.png);
+background-position: center center;
+background-size: cover;
+padding: 100px 0;
+height: 333px;
+}
+.servicess{
+ 
+  
+  z-index: 999;
+  background: #27272D;
+  opacity: .9;
+  height: 333px;
+  width: 100%;
+}
+

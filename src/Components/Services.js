@@ -4,16 +4,17 @@ import { FaPlay } from 'react-icons/fa'
 import Footer from './Footer'
 import PageHeader from './PageHeader'
 import sservices from '../Images/sservices.jpg'
+import servvv from '../Images/servvv.png'
 const Services = () => {
   return (
     <>
       <Navbar />
       <PageHeader Head="Services" />
-      <Container>
+      <Container className='py-5'>
         <Row>
           <Col lg={6} md={12}>
             <div className='about-video-content position-relative'>
-              <img src={sservices} className="img-fluid" alt="video-img" />
+              <img src={sservices} className="img-fluid" alt="service-img" />
               <div className='position-absolute about-video'>
                 <a href='#video' className='position-relative d-block video-link' title='play'>
                   <FaPlay className='position-absolute v-icon' />
@@ -37,13 +38,12 @@ const Services = () => {
           </Col>
         </Row>
       </Container>
-      <Container fluid>
-        <Row>
-          <Col>
 
-          </Col>
-        </Row>
-      </Container>
+      <div className='img-service'>
+        <div className='servicess'>
+
+        </div>
+      </div>
 
     </>
   )
