@@ -557,3 +557,16 @@ Style pageHeader Component
   font-weight: 800;
   font-size: 45px;
 }
+.service-div{
+  border-left: 6px solid #30A84B!important;
+}
+.service-head{
+  font-size: 30px;
+  line-height: 56px;
+  text-transform: uppercase;
+  color: #30a84b;
+  margin-bottom: 10px;
+  font-weight: 800;
+  margin-left: 10px;
+  margin-right: 10px;
+}

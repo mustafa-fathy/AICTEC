@@ -25,7 +25,7 @@ let About = ()=> {
 
     return(
         <div>
-            <PageHeader />
+            <PageHeader Head="About-Us" />
             <div className="container">
                     {/* about info  */}
                     <div className='about-info'>

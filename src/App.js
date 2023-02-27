@@ -5,14 +5,16 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './index.css';
 import About from './Components/About';
+import Services from './Components/Services';
 function App() {
   return (
     <div>
       <BrowserRouter>
       <HeaderNavbar />
         <Routes>
-          <Route path='/home' element={<Home />} />
+          <Route path='/' element={<Home />} />
           <Route path='/about' element={<About />} />
+          <Route path='/services' element={<Services/>} />
         </Routes>
       <Footer />
       </BrowserRouter>
