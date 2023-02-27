@@ -1,7 +1,7 @@
 import { FaPlay} from "react-icons/fa";
 import PageHeader from "./PageHeader";
 import SectionHeading from "./SectionHeading";
-import {Row, Col, Card, Button} from "react-bootstrap";
+import {Row, Col, Card} from "react-bootstrap";
 import videoimg from '../Images/videoImg.png';
 import aboutVision from "../Images/aboutvision.png";
 import aboutExcellent from "../Images/aboutxcellence.png";
@@ -12,6 +12,8 @@ import Director1 from "../Images/director1.jpg";
 import Director2 from "../Images/director2.jpg";
 import Director3 from "../Images/director3.jpg";
 import Director4 from "../Images/director4.jpg";
+import manufscturingImg from "../Images/manufactingimg.jpg";
+import coperatoeImg from "../Images/cooperator.jpg";
 let About = ()=> {
     let SectionHeadingInfo = [
         {title:"about", sectionDescription:"Your Partner for Tech Innovation"},
@@ -22,14 +24,13 @@ let About = ()=> {
         {title:"Principles & Goals", sectionDescription:"Aictec International Company is committed to develop and implement projects in accordance to international standards to make the flow of projects easy and highly efficient."},
         {title:"BOARD OF DIRECTORS", sectionDescription:"Together, we strive to achieve Saudi vision 2030."},
     ]
-
     return(
         <div>
             <PageHeader />
-            <div className="container">
+                <div className="container mb-5">
                     {/* about info  */}
                     <div className='about-info'>
-                        <Row>
+                        <Row className="align-items-center">
                             <Col lg={6} md={12}>
                                 <div className='about-video-content position-relative'>
                                     <img src={videoimg} className="img-fluid" alt="video-img" />
@@ -88,13 +89,14 @@ let About = ()=> {
                             </div>
                         </Col>
                     </Row>
+                    {/* directors  */}
                     <SectionHeading title={SectionHeadingInfo[6].title} sectionDescription={SectionHeadingInfo[6].sectionDescription}/>
                     <div className="container">
                         <Row className="director">
                             <Col lg={3} md={6} sm={12}>
                                 <Card>
                                     <Card.Img variant="top" src={Director1} />
-                                    <Card.Body>
+                                    <Card.Body className="directors">
                                         <Card.Title>CHAIRMAN OF BOARD OF DIRECTORS </Card.Title>
                                         <Card.Text>
                                             <div className="card-p b-0">
@@ -108,12 +110,11 @@ let About = ()=> {
                             <Col lg={3} md={6} sm={12}>
                                 <Card>
                                     <Card.Img variant="top" src={Director2} />
-                                    <Card.Body>
+                                    <Card.Body className="directors">
                                         <Card.Title>MEMBER OF THE BOARD OF DIRECTORS</Card.Title>
                                         <Card.Text>
                                             <div className="card-p b-0">
                                                 <p className="">MR. MISHAAL AL KATHIRI</p>
-                                                <p className="mb-0 ">ABDULLAH AL SHURAIM</p>
                                             </div>
                                         </Card.Text>
                                     </Card.Body>
@@ -122,12 +123,11 @@ let About = ()=> {
                             <Col lg={3} md={6} sm={12}>
                                 <Card>
                                     <Card.Img variant="top" src={Director3} />
-                                    <Card.Body>
+                                    <Card.Body className="directors">
                                         <Card.Title>MEMBER OF THE BOARD OF DIRECTORS</Card.Title>
                                         <Card.Text>
                                             <div className="card-p b-0">
                                                 <p className="">MR. AHMED AL SAYEGH</p>
-                                                <p className="mb-0 ">ABDULLAH AL SHURAIM</p>
                                             </div>
                                         </Card.Text>
                                     </Card.Body>
@@ -136,7 +136,7 @@ let About = ()=> {
                             <Col lg={3} md={6} sm={12}>
                                 <Card>
                                     <Card.Img variant="top" src={Director4} />
-                                    <Card.Body>
+                                    <Card.Body className="directors">
                                         <Card.Title>CHIEF EXECUTIVE OFFICER</Card.Title>
                                         <Card.Text>
                                             <div className="card-p b-0">
@@ -150,6 +150,57 @@ let About = ()=> {
                         </Row>
                     </div>
                 </div>
+                <div className="space-150"></div>
+                <section className="about-manufscturing pt-5">
+                    <div className="container-fluid manufscturing ">
+                        <div className="container position-relative">
+                            <Row className="justify-content-between">
+                                <Col lg={6} md={6} sm={12} className="py-3">
+                                    <div className="manufscturing-text p-3">
+                                        <h2 className="text-uppercase ps-3  position-relative mt-3">manufscturing</h2>
+                                        <p className="mt-4">Advance International company owns a private factory that manufactures, assembly and development many products that serve the local market now and the global in future.
+                                            In the fields of technology and artificial intelligence, as many developers and engineers work within the company to develop many technologies.
+                                        </p>
+                                    </div>
+                                </Col>
+                                <Col lg={4} md={4} sm={12}>
+                                    <div className="manufscturing-img position-relative">
+                                        <img src={manufscturingImg} alt="manufscturingImg"/>
+                                    </div>
+                                </Col>
+                            </Row>
+                        </div>
+                    </div>
+                </section>
+                <section className="about-cooperator mt-5">
+                    <div className="space-150"></div>
+                    <div className="container">
+                        <Row>
+                            <Col lg={6} md={6} sm={12}>
+                                <div className="operactor-img">
+                                    <img src={coperatoeImg} alt="copeartorImg" />
+                                </div>
+                            </Col>
+                            <Col lg={6} md={6} sm={12}>
+                                <div className="operactor-text">
+                                    <p className="operator-text-p">
+                                        <h4 className="card-title">Corporate governance</h4>
+                                        <p className="card-text coperator-p">At AICTEC, we consider governance an integral part of our core values, and we consider it the main influence on the way the company is managed and on our relations with all parties related to work.
+                                            We fully believe that the application of the highest standards in governance is essential to the quality and integrity of our activities, business, and the sustainable growth of the company.
+                                        </p>
+                                    </p>
+                                    <p className="operator-text-p">
+                                        <h4 className="card-title">Saudi Standards of Corporate Governance</h4>
+                                        <p className="card-text coperator-p">The Capital Market Authority issued a decision to gradually apply the standards and requirements of corporate governance,
+                                            starting from the year 2012 AD, to all companies in the Saudi capital market, whether they are listed companies or authorized and authorized individuals. This is considered part of the efforts of the Capital Market Authority to raise the levels of quality,
+                                            transparency, and disclosure in the securities business sector to create an appropriate investment environment.
+                                        </p>
+                                    </p>
+                                </div>
+                            </Col>
+                        </Row>
+                    </div>
+                </section>
         </div>
     )
 };
