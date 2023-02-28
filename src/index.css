@@ -759,28 +759,28 @@ Style Booking Component
   border-top-right-radius: 10px;
   border-top-left-radius: 10px;
   height: 55px;
+  cursor: pointer;
 }
 #bootstrap-overrides .form-select:focus {
   box-shadow: none;
 }
-/* slider */
-.slider {
-  height: 200px !important;
-}
-.slider .track {
+.available-days , .available-houres {
+  margin-bottom: 0;
+  padding: 15px;
   text-align: center;
+  border-radius: 10px;
+  font-weight: bold ;
+  cursor: pointer;
+  margin-bottom: 20px;
 }
-.slider-element-content {
-  position: relative;
+.available-days {
+  background-color: var(--second-color);
+  color: #eee;
 }
-.slider-element h2 {
-  margin: 0 auto;
-  padding: 5px;
-  color: #fff;
+.available-houres.time {
+  border: 2px solid #eee;
+}
+.available-days.active {
+  transition: var(--main-transition);
   background-color: var(--main-color);
-  width: 200px;
-  border-radius: 8px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%,-50%);
 }

@@ -1,11 +1,9 @@
 import logo from '../Images/logowhite.svg';
-import Slider from 'react-animated-slider';
-import 'react-animated-slider/build/horizontal.css';
-import {Row, Col, Form, Carousel} from "react-bootstrap";
+import {Row, Col, Form} from "react-bootstrap";
 let Booking = ()=> {
     return(
         <div>
-            <Row className='pt-3'>
+            <Row className=''>
                 <Col lg={5}>
                     <div className="booking-img position-relative img-fluid">
                         <div className="logo-img bookinglogo">
@@ -17,7 +15,7 @@ let Booking = ()=> {
                         </div>
                     </div>
                 </Col>
-                <Col lg={7}>
+                <Col lg={7} className='pt-5'>
                     <div className='booking-nav d-flex justify-content-between align-items-center px-5 py-3'>
                         <a href="#w"> Get Consulting </a>
                         <Form className='booking-form d-flex align-items-center'>
@@ -31,48 +29,39 @@ let Booking = ()=> {
                         </Form>
                     </div>
                     <hr />
-                    {/* <Carousel>
-                        <Carousel.Item>
-                            <Carousel.Caption>
-                                <h3>First slide label</h3>
-                                <p>Nulla vitae elit libero, a pharetra augue mollis interdum.</p>
-                            </Carousel.Caption>
-                        </Carousel.Item>
-                        <Carousel.Item>
-                            <Carousel.Caption>
-                                <h3>Second slide label</h3>
-                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                            </Carousel.Caption>
-                        </Carousel.Item>
-                        <Carousel.Item>
-                            <Carousel.Caption>
-                                <h3>Third slide label</h3>
-                                <p>Praesent commodo cursus magna, vel scelerisque nisl consectetur.</p>
-                            </Carousel.Caption>
-                        </Carousel.Item>
-                    </Carousel> */}
-                    <div className='booking-appointment'>
-                        <div className='d-flex justify-content-center align-items-center'>
-                            <Slider>
-                                <div className='slider-element position-relative'>
-                                    <div className='slider-element-content d-flex justify-content-center align-items-center position-absolute'>
-                                        <h2>one</h2>
-                                        <h2>two</h2>
-                                        <h2>three</h2>
-                                    </div>
-                                </div>
-                                <div className='slider-element'>
-                                    <h2>one</h2>
-                                </div>
-                                <div className='slider-element'>
-                                    <h2>one</h2>
-                                </div>
-                            </Slider>
-                        </div>
+                    <div className='booking-days pt-3'>
+                        <h2 className='text-center text-capitalize'>available days</h2>
+                        <Row className='justify-content-start align-items-center pt-5'>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days active'>Th 3 March</p>
+                            </Col>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days'>Sun 5 March</p>
+                            </Col>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days'>Wen 8 March</p>
+                            </Col>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days'>Fri 10 March</p>
+                            </Col>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days'>Mon 13 March</p>
+                            </Col>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days'>Mon 13 March</p>
+                            </Col>
+                            <Col lg={2} md={2} sm={4}>
+                                <p className='available-days'>Mon 13 March</p>
+                            </Col>
+                        </Row>
                     </div>
-                    <div className='ss'>
-                        <h2>othe</h2>
-                    </div>
+                    <hr />
+                    <h2 className='text-center text-capitalize'>available houres</h2>
+                    <Row className='pt-3'>
+                        <Col lg={2} md={2} sm={4}><p className='available-houres time'>11:00 AM</p></Col>
+                        <Col lg={2} md={2} sm={4}><p className='available-houres time'>1:00 PM</p></Col>
+                        <Col lg={2} md={2} sm={4}><p className='available-houres time'>5:00 PM</p></Col>
+                    </Row>
                 </Col>
             </Row>
         </div>
