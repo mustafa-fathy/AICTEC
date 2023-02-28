@@ -1,9 +1,9 @@
 import logo from '../Images/logowhite.svg';
 import Slider from 'react-animated-slider';
 import 'react-animated-slider/build/horizontal.css';
-import {Row, Col, Form, Carousel} from "react-bootstrap";
-let Booking = ()=> {
-    return(
+import { Row, Col, Form, Carousel } from "react-bootstrap";
+let Booking = () => {
+    return (
         <div>
             <Row className='pt-3'>
                 <Col lg={5}>

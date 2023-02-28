@@ -41,7 +41,7 @@ const Services = () => {
             </div>
           </Col>
           <Col lg={6} md={12}>
-            <div className='service-div'>
+            <div className='service-div px-3'>
               <h2 className='service-head'>
                 CROWD ORGANIZATION SOLUTIONS
               </h2>
