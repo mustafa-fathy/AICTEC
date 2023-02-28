@@ -15,7 +15,7 @@ body {
   font-family: 'Lato', sans-serif !important;
   font-family: 'Open Sans', sans-serif !important;
 }
-a, ul {
+a,ul {
   text-decoration: none !important;
   list-style: none;
 }
@@ -65,9 +65,6 @@ Style pageHeader Component
 /* ------------------
 style the Navbar
 ---------------------- */
-#one {
-  color: red;
-}
 .logo-img {
   max-width: 100%;
   height: auto;
@@ -89,7 +86,7 @@ style the Navbar
 .nav-link.active {
   color: var(--main-color) !important;
 }
-#nav-links  {
+#nav-links {
   color: #eeee;
 }
 #link1 {
@@ -100,7 +97,7 @@ style the Navbar
   color: #eee;
 }
 .contact-btn {
-  color: #fff!important;
+  color: #fff !important;
   font-family: boldnumber;
   background: #30A84B;
   border: 1px solid #30A84B;
@@ -142,7 +139,7 @@ style the Navbar
   font-size: 10px;
   margin-right: 10px;
   /* display: none; */
-} 
+}
 .dropdown-item:hover .dropdown-item svg {
   display: block;
 }
@@ -181,9 +178,9 @@ Style Home Section
   font-size: 60px;
   font-weight: 800;
 }
-.carousel-item-heading > p{
+.carousel-item-heading>p {
   color: #aeaacb;
-  line-height: 48px ;
+  line-height: 48px;
   text-align: start;
   font-size: 60px;
 }
@@ -208,7 +205,7 @@ Style About Section
 .about-video {
   top: 50%;
   left: 40%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
 }
 .video-link {
   display: inline-block;
@@ -231,7 +228,7 @@ Style About Section
   cursor: pointer;
   top: 50%;
   left: 50%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
 }
 .video-link:hover {
   background-color: var(--main-color);
@@ -275,7 +272,7 @@ Style About Section
   width: 3px;
   height: calc(100% - 80px);
 }
-.certificate-text > h5 {
+.certificate-text>h5 {
   cursor: pointer;
   font-size: 26px !important;
   text-transform: capitalize;
@@ -283,14 +280,14 @@ Style About Section
   line-height: 1.2;
   color: #000000d9 !important;
 }
-.certificate-text > p {
+.certificate-text>p {
   font-size: 22px;
   font-weight: 300;
   font-family: 'Lato';
 }
 /* Why US */
 .choose-us {
-  border-bottom: 2px solid rgba(0,0,0,.187);
+  border-bottom: 2px solid rgba(0, 0, 0, .187);
 }
 .choose-us-link {
   text-transform: uppercase;
@@ -312,12 +309,12 @@ Style About Section
   color: var(--main-color);
   font-weight: 700;
   border-bottom: 3px solid var(--main-color);
-} 
+}
 .choose-us-link h3 {
   font-weight: 300;
   font-family: 'Lato';
 }
-.choose-us-link.active  h3 {
+.choose-us-link.active h3 {
   font-weight: 700 !important;
   font-family: 'Almarai';
 }
@@ -346,7 +343,7 @@ Style About Section
   margin-bottom: 1rem;
 }
 .goals-box {
-  border: 2px solid rgba(0,0,0,.187);
+  border: 2px solid rgba(0, 0, 0, .187);
   border-radius: 10px;
   min-height: 350px;
 }
@@ -370,7 +367,7 @@ Style About Section
   background-color: var(--second-color);
   margin-top: 5rem;
 }
-.manufscturing > div {
+.manufscturing>div {
   z-index: 100;
 }
 .manufscturing-text h2 {
@@ -420,7 +417,7 @@ Style About Section
 Style Services Section
 ---------------------- */
 .services-item {
-  background: linear-gradient(180deg,#F8F8F8 0%,rgba(248,248,248,0) 100%);
+  background: linear-gradient(180deg, #F8F8F8 0%, rgba(248, 248, 248, 0) 100%);
   cursor: pointer;
 }
 .services-item:hover {
@@ -446,7 +443,7 @@ Style Services Section
 /* ------------------
 Style News Section
 ---------------------- */
-.card-title  {
+.card-title {
   font-size: 20px !important;
   font-weight: 800 !important;
   text-transform: capitalize;
@@ -465,23 +462,23 @@ Style News Section
   border-bottom: 1px solid #e4e4e7;
   opacity: 0.7;
 }
-.news-items > svg{
+.news-items>svg {
   font-size: 20px;
 }
 .card-news-link:hover {
   cursor: pointer;
 }
-.card-news-link > svg {
+.card-news-link>svg {
   font-size: 20px;
 }
-.card-news-link > span {
+.card-news-link>span {
   font-weight: 600;
   font-size: 1rem;
 }
 .news-btn {
   width: fit-content !important;
   background-color: var(--main-color);
-  margin:20px 20px 0 auto !important;
+  margin: 20px 20px 0 auto !important;
   color: #eee;
   padding: 14px;
   border-radius: 8px;
@@ -496,24 +493,26 @@ Style News Section
 Style Contact Section
 ---------------------- */
 #Contact {
-  background: linear-gradient(180deg,rgba(230,255,235,0) 0%,rgba(230,255,235,.45) 31.77%,rgba(230,255,235,.45) 64.06%,rgba(230,255,235,0) 100%);;
+  background: linear-gradient(180deg, rgba(230, 255, 235, 0) 0%, rgba(230, 255, 235, .45) 31.77%, rgba(230, 255, 235, .45) 64.06%, rgba(230, 255, 235, 0) 100%);
+  ;
 }
 .contact-icons {
   font-size: 45px;
   color: var(--main-color);
 }
-.mailbox{
+.mailbox {
   background-color: var(--second-color);
-  padding: 30px 30px 12px 30px;;
+  padding: 30px 30px 12px 30px;
+  ;
   border-radius: 20px;
 }
-.contact-mails > h5 {
+.contact-mails>h5 {
   color: #ffff;
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 2rem;
 }
-.contact-mails > p:first-of-type {
+.contact-mails>p:first-of-type {
   font-weight: 300;
   line-height: 1.875;
   font-size: 22px;
@@ -522,8 +521,8 @@ Style Contact Section
 .aictec-mail {
   color: #30a84b;
   font-weight: 400;
-  font-size: 24px!important;
-  line-height: 58px!important;
+  font-size: 24px !important;
+  line-height: 58px !important;
 }
 .aictec-mail:hover {
   cursor: pointer;
@@ -537,7 +536,7 @@ Style Contact Section
   border: 1px solid #F1F1F1;
   box-shadow: 0 4px 75px #00000012;
   border-radius: 20px;
-} 
+}
 .contact-form label {
   color: var(--main-color);
   font-size: 15px;
@@ -577,7 +576,7 @@ Style Footer Section
   margin-top: 5rem;
   background-size: cover;
 }
-.footer-btn  {
+.footer-btn {
   background-color: var(--main-color) !important;
   color: #eee !important;
   text-transform: uppercase;
@@ -599,7 +598,7 @@ Style Footer Section
 .footer-links li {
   padding-bottom: 15px;
 }
-.footer-links li a{
+.footer-links li a {
   text-decoration: none;
   color: #eeeeee8f;
   padding-bottom: 15px;
@@ -613,7 +612,7 @@ Style Footer Section
   font-size: 32px;
 }
 .copy-right {
-  background-color: rgba(255,255,255,.15);
+  background-color: rgba(255, 255, 255, .15);
   border-radius: 10px;
 }
 .copy-right p {
@@ -649,9 +648,139 @@ Style pageHeader Component
   border-radius: 6px;
   color: #45454591;
   cursor: pointer;
+}
+.pageheader h2 {
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 45px;
+}
+.service-div {
+  border-left: 6px solid #30A84B !important;
+}
+.service-head {
+  font-size: 30px;
+  line-height: 56px;
+  text-transform: uppercase;
+  color: #30a84b;
   margin-bottom: 10px;
 }
 .cat-list {
   position: sticky;
   top: 20px;
+}
+.img-service {
+  background-image: url(Images/servvv.png);
+  background-position: center center;
+  background-size: cover;
+  padding: 100px 0;
+  height: 333px;
+}
+.servicess {
+  height: 333px;
+  width: 100%;
+  bottom: 100px;
+  left: 0;
+  z-index: 999;
+  background: #27272D;
+  opacity: 0.9;
+  position: relative;
+}
+.bannner-head{
+  color: #30a84b;
+    position: relative;
+    z-index: 99999;
+    font-size: 30px;
+    font-family: "marai";
+    font-weight: bold;
+}
+.banner-pargraph{
+  color: #fff;
+  position: relative;
+  z-index: 99999;
+  font-family: "maraiwligth";
+  font-size: 20px;
+}
+/* ------------------
+Style Booking Component
+---------------------- */
+.booking-img {
+  background: linear-gradient( rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4) ), url("./Images/booking-img.png");
+  background-size: cover;
+}
+.booking-img {
+  min-height: 100vh;
+}
+.logo-img.bookinglogo {
+  position: absolute;
+  top: 6%;
+  left: 4%;
+}
+.logo-img.bookinglogo img {
+  width: 150px;
+}
+.booking-img-text {
+  bottom: 20%;
+  left: 4%;
+  color: #eee;
+}
+.booking-img-text h4 {
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--main-color);
+}
+.booking-img-text p {
+  font-size: 25px;
+  letter-spacing: 1.5px;
+}
+.booking-form p {
+  white-space: nowrap;
+  font-weight: bold;
+}
+.booking-nav {
+  background-color: #F9F9F9;
+}
+.booking-nav a{
+  font-family: "marai";
+  font-weight: bolder;
+  font-size: 20px;
+  color: var(--main-color);
+}
+.booking-nav a:hover {
+  color: var(--main-color);
+}
+#bootstrap-overrides .form-select {
+  width: auto;
+  color: #30a84b;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: "maraiwligth";
+  border: 1px solid #30A84B;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  height: 55px;
+}
+#bootstrap-overrides .form-select:focus {
+  box-shadow: none;
+}
+/* slider */
+.slider {
+  height: 200px !important;
+}
+.slider .track {
+  text-align: center;
+}
+.slider-element-content {
+  position: relative;
+}
+.slider-element h2 {
+  margin: 0 auto;
+  padding: 5px;
+  color: #fff;
+  background-color: var(--main-color);
+  width: 200px;
+  border-radius: 8px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
 }

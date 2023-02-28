@@ -48,7 +48,7 @@ function HeaderNavbar() {
                             <Button variant="" className="text-uppercase contact-btn">contact us</Button>
                         </Nav.Link>
                         <Nav.Link className="book-consultation" href="#Book a consultation">
-                            <Link to={'/book'}>
+                            <Link to={'/book-a-consultation'}>
                                 <Button variant="primary" className="text-uppercase consultation">Book a consultation</Button>
                             </Link>
                         </Nav.Link>
