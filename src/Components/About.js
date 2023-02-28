@@ -38,6 +38,8 @@ let About = ()=> {
                                         <a href='#video' className='position-relative d-block video-link' title='play'>
                                             <FaPlay className='position-absolute v-icon'/>
                                         </a>
+
+                                        
                                     </div>
                                 </div>
                             </Col>

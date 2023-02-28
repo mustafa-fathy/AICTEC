@@ -42,7 +42,7 @@ function Home() {
         <div>
         {/* build the home  */}
             <section id='Home'>
-                <Carousel>
+                <Carousel className="position-relative">
                     <Carousel.Item interval={1000}>
                         <img className="d-block w-100" src={slider1} alt="Second slide" />
                         <Carousel.Caption className='slider-odd'>
