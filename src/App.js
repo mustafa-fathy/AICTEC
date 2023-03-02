@@ -8,6 +8,7 @@ import './index.css';
 import About from './Components/About';
 import Booking from './Components/Booking';
 import Services from './Components/Services';
+import BookingForm from './Components/BookingForm';
 function App() {
   return (
     <div>
@@ -18,7 +19,8 @@ function App() {
           <Route path='/about' element={<About />} />
           <Route path='/products' element={<Products />} />
           <Route path='/book-a-consultation' element={<Booking />} />
-          <Route path='/services' element={<Services/>} />
+          <Route path='/services' element={<Services />} />
+          <Route path='/booking-form' element={<BookingForm/>} />
         </Routes>
       <Footer />
       </BrowserRouter>

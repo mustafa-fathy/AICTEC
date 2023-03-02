@@ -1,6 +1,19 @@
 import logo from '../Images/logowhite.svg';
 import { Row, Col, Form } from "react-bootstrap";
+import { Link } from 'react-router-dom';
 let Booking = () => {
+    {
+        let days = document.querySelectorAll(".available-days");
+        // console.log(days);
+        days.forEach((ele)=> {
+            ele.addEventListener("click", (e)=> {
+                days.forEach((day)=> {
+                    day.classList.remove("active")
+                })
+                e.currentTarget.classList.add("active")
+            })
+        })
+    }
     return (
         <div>
             <Row className=''>
@@ -21,10 +34,10 @@ let Booking = () => {
                         <Form className='booking-form d-flex align-items-center'>
                             <p className='mb-0 pe-3'>  Your timezone </p>
                             <Form.Select aria-label="Default select example">
-                                <option>Open this select menu</option>
-                                <option value="1">One</option>
-                                <option value="2">Two</option>
-                                <option value="3">Three</option>
+                                <option> Saudi Arabia+03:00 </option>
+                                <option value="1"> Afghanistan+04:30 </option>
+                                <option value="2"> North Korea+09:00 </option>
+                                <option value="3"> Norway+01:00 </option>
                             </Form.Select>
                         </Form>
                     </div>
@@ -56,12 +69,21 @@ let Booking = () => {
                         </Row>
                     </div>
                     <hr />
-                    <h2 className='text-center text-capitalize'>available houres</h2>
-                    <Row className='pt-3'>
-                        <Col lg={2} md={2} sm={4}><p className='available-houres time'>11:00 AM</p></Col>
-                        <Col lg={2} md={2} sm={4}><p className='available-houres time'>1:00 PM</p></Col>
-                        <Col lg={2} md={2} sm={4}><p className='available-houres time'>5:00 PM</p></Col>
-                    </Row>
+                    <div className='booking-days'>
+                        <h2 className='text-center text-capitalize'>available houres</h2>
+                        <Row className='pt-5'>
+                            <Col lg={2} md={2} sm={4}><p className='available-hours '>11:00 AM</p></Col>
+                            <Col lg={2} md={2} sm={4}><p className='available-hours '>1:00 PM</p></Col>
+                            <Col lg={2} md={2} sm={4}><p className='available-hours '>5:00 PM</p></Col>
+                        </Row>
+                        <Link to={'/booking-form'}>
+                            <button class=" d-flex news-btn next text-uppercase">next</button>
+                        </Link>
+                    </div>
+                    <hr />
+                    <div className='back-btn'>
+                        <button class=" d-flex back-btn text-uppercase">back home</button>
+                    </div>
                 </Col>
             </Row>
         </div>

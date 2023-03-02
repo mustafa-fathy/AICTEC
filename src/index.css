@@ -705,7 +705,7 @@ Style pageHeader Component
 Style Booking Component
 ---------------------- */
 .booking-img {
-  background: linear-gradient( rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4) ), url("./Images/booking-img.png");
+  background: linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6) ), url("./Images/booking-img.png");
   background-size: cover;
 }
 .booking-img {
@@ -741,7 +741,7 @@ Style Booking Component
   background-color: #F9F9F9;
 }
 .booking-nav a{
-  font-family: "marai";
+  font-family: "Lato";
   font-weight: bolder;
   font-size: 20px;
   color: var(--main-color);
@@ -754,7 +754,6 @@ Style Booking Component
   color: #30a84b;
   font-size: 16px;
   line-height: 24px;
-  font-family: "maraiwligth";
   border: 1px solid #30A84B;
   border-top-right-radius: 10px;
   border-top-left-radius: 10px;
@@ -764,7 +763,7 @@ Style Booking Component
 #bootstrap-overrides .form-select:focus {
   box-shadow: none;
 }
-.available-days , .available-houres {
+.available-days , .available-hours {
   margin-bottom: 0;
   padding: 15px;
   text-align: center;
@@ -772,15 +771,36 @@ Style Booking Component
   font-weight: bold ;
   cursor: pointer;
   margin-bottom: 20px;
-}
-.available-days {
   background-color: var(--second-color);
   color: #eee;
 }
-.available-houres.time {
-  border: 2px solid #eee;
-}
+
 .available-days.active {
   transition: var(--main-transition);
   background-color: var(--main-color);
 }
+.booking-days h2 {
+  font-size: 30px;
+  font-weight: 700;
+  border-left-color: var(--main-color);
+  border-left: 6px solid var(--main-color);
+  width: fit-content;
+  margin: 0 auto;
+  padding-left: 10px;
+}
+.back-btn {
+  text-align: center;
+  width: 50%;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  border-color: #eee;
+}
+.news-btn.next {
+  background-color: #eee;
+  color: black;
+  border: 1px solid var(--main-color);
+}
+
