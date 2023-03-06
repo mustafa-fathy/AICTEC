@@ -804,3 +804,18 @@ Style Booking Component
   border: 1px solid var(--main-color);
 }
 
+.list-group-item+.list-group-item {
+  border-top-width: 1px !important;
+  border-radius: 5px !important;
+  font-family: "boldnumber";
+  font-weight: 300;
+  
+}
+.list-group-item+.list-group-item:hover{
+  background-color: #30A84B !important;
+  color: #fff;
+}
+.list-group-item.active{
+  background-color: #30A84B !important;
+  border-color: #30A84B !important;
+}
