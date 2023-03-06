@@ -47,7 +47,7 @@ let Products = () => {
                     </Col>
                     <Col lg={6} md={9} sm={12} className="d-flex">
                     <Card style={{height:'fit-content'}} className=' mx-2'>
-      <Card.Img variant="top" src={lock} />
+      <Card.Img style={{backgroundColor:'#e6e6e6'}} variant="top" src={lock} />
       <Card.Body>
         <Card.Title>Card Title</Card.Title>
         <p>
@@ -57,7 +57,7 @@ let Products = () => {
       </Card.Body>
     </Card>
     <Card style={{height:'fit-content'}} className=' mx-2 '>
-      <Card.Img variant="top" src={lock}/>
+      <Card.Img  style={{backgroundColor:'#e6e6e6'}}  variant="top" src={lock}/>
       <Card.Body>
         <Card.Title>Card Title</Card.Title>
         <p>
@@ -67,7 +67,7 @@ let Products = () => {
       </Card.Body>
     </Card>
     <Card style={{height:'fit-content'}} className=' mx-2'>
-      <Card.Img variant="top" src={lock} />
+      <Card.Img  style={{backgroundColor:'#e6e6e6'}}  variant="top" src={lock} />
       <Card.Body>
         <Card.Title>Card Title</Card.Title>
         <p>
