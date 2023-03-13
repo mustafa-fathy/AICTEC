@@ -1,6 +1,6 @@
 import HeaderNavbar from './Components/Navbar';
 import Home from './Components/Home';
-import Products from './Components/Produsts';
+import Products from './Components/Products';
 import Footer from './Components/Footer';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
