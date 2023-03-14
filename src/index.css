@@ -11,9 +11,9 @@
   scroll-behavior: smooth;
 }
 body {
-  font-family: 'Almarai', sans-serif !important;
-  font-family: 'Lato', sans-serif !important;
-  font-family: 'Open Sans', sans-serif !important;
+  font-family: 'Almarai', sans-serif ;
+  font-family: 'Lato', sans-serif ;
+  font-family: 'Open Sans', sans-serif ;
 }
 a,ul {
   text-decoration: none !important;
@@ -28,12 +28,14 @@ a,ul {
   color: var(--main-color);
   text-transform: uppercase;
   font-weight: 400;
+
   font-size: 14px;
   margin-bottom: 20px;
 }
 .main-heading-h {
   font-size: 30px;
   font-weight: 800;
+  font-family: 'Cairo';
   text-transform: capitalize;
 }
 .section-heading {
@@ -774,7 +776,6 @@ Style Booking Component
   background-color: var(--second-color);
   color: #eee;
 }
-
 .available-days.active {
   transition: var(--main-transition);
   background-color: var(--main-color);
@@ -803,13 +804,11 @@ Style Booking Component
   color: black;
   border: 1px solid var(--main-color);
 }
-
 .list-group-item+.list-group-item {
   border-top-width: 1px !important;
   border-radius: 5px !important;
   font-family: "boldnumber";
   font-weight: 300;
-  
 }
 .list-group-item+.list-group-item:hover{
   background-color: #30A84B !important;
@@ -818,5 +817,44 @@ Style Booking Component
 .list-group-item.active{
   background-color: #30A84B !important;
   border-color: #30A84B !important;
- 
+}
+/*------------------------------
+projects
+-------------------------------*/
+.project-h {
+  margin-bottom: 0;
+  line-height: 48px;
+  font-weight: 800;
+  font-size: 36px;
+}
+.projects-img {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.projects-info:hover {
+  cursor: pointer;
+}
+.projects-info:hover .projects-name {
+  display: block;
+}
+.projects-img img {
+  transform: scale(1.4);
+}
+.projects-name  {
+  display: none;
+}
+.projects-info:hover .projects-img img {
+  transform: scale(1);
+  transition:  all .4s linear ;
+  filter: brightness(50%);
+}
+.projects-name {
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  font-size: 24px;
+  color: white;
+  font-weight: 800;
+  font-family: 'Lato';
 }

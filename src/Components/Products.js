@@ -47,7 +47,6 @@ let Products = () => {
           </Col>
           <Col lg={9} md={8} className='' >
             <Row >
-
               <Card className="col-lg-3 col-md-6 col-sm-6" >
                 <Card.Img style={{ backgroundColor: '#e6e6e6' }} variant="top" src={lock} />
                 <Card.Body>
@@ -79,10 +78,8 @@ let Products = () => {
                   </p>
                 </Card.Body>
               </Card>
-
             </Row>
             <Row >
-
 <Card className="col-lg-3 col-md-6 col-sm-6" >
   <Card.Img style={{ backgroundColor: '#e6e6e6' }} variant="top" src={lock} />
   <Card.Body>

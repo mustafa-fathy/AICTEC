@@ -14,7 +14,6 @@ function HeaderNavbar() {
                         <img src={logo} alt="logo" className="logo-img"></img>
                     </a>
                 </div>
-                {/* AIC<span style={{color:"green"}}>TEC</span> */}
                 <Navbar.Toggle aria-controls="navbarScroll" />
                 <Navbar.Collapse id="navbarScroll " className='navbar-links'>
                     <Nav className="my-2 my-lg-0 align-items-center"  style={{textTransform:"uppercase"}} navbarScroll >
@@ -37,7 +36,9 @@ function HeaderNavbar() {
                         </NavDropdown>
                         <Nav.Link href="#action2">careers</Nav.Link>
                         <NavDropdown title="media center" id="navbarScrollingDropdown link1">
-                            <NavDropdown.Item href="#Projects"><FaCircle />  Projects</NavDropdown.Item>
+                            <Link  to={"/projects"}>
+                                <NavDropdown.Item href="#Projects"><FaCircle />  Projects</NavDropdown.Item>
+                            </Link>
                             <NavDropdown.Item href="#Our Partners"><FaCircle />  Our Partners</NavDropdown.Item>
                             <NavDropdown.Item href="#News"><FaCircle />  News</NavDropdown.Item>
                             <NavDropdown.Item href="#Case Studies"><FaCircle />  Case Studies</NavDropdown.Item>
